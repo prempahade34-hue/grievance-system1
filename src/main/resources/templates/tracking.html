@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Complaint</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            GrievanceAI
+        </div>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/complaint">Complaint</a>
+            <a href="/tracking">Track</a>
+            <a href="/dashboard">Dashboard</a>
+            <a href="/admin">Admin</a>
+        </div>
+
+    </nav>
+
+    <section class="complaint-section">
+
+        <div class="complaint-box">
+
+            <h1>Track Complaint</h1>
+
+            <input type="text"
+                   placeholder="Enter Complaint Token"
+                   class="input-field"
+                   id="trackingInput">
+
+            <button type="button"
+                    class="submit-btn"
+                    onclick="trackComplaint()">
+
+                Track Status
+
+            </button>
+
+            <div id="trackingResult"></div>
+
+        </div>
+
+    </section>
+
+    <script src="/js/script.js"></script>
+
+</body>
+</html>

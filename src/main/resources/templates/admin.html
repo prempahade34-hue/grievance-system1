@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width,
+                   initial-scale=1.0">
+
+    <title>
+        Admin Dashboard
+    </title>
+
+    <link rel="stylesheet"
+          href="/css/style.css">
+
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            GrievanceAI
+        </div>
+
+        <div class="nav-links">
+
+            <a href="/">
+                Home
+            </a>
+
+            <a href="/complaint">
+                Complaint
+            </a>
+
+            <a href="/tracking">
+                Track
+            </a>
+
+            <a href="/dashboard">
+                Dashboard
+            </a>
+
+            <a href="/admin">
+                Admin
+            </a>
+
+        </div>
+
+    </nav>
+
+    <section class="complaint-section">
+
+        <div class="complaint-box"
+             style="width:90%;">
+
+            <h1>
+                Admin Dashboard
+            </h1>
+
+            <input type="text"
+                   id="searchToken"
+                   class="input-field"
+                   placeholder="Search Complaint By Token">
+
+            <div class="admin-btn-group">
+
+                <button
+                        class="submit-btn admin-btn"
+                        onclick="searchComplaint()">
+
+                    Search Complaint
+
+                </button>
+
+                <button
+                        class="submit-btn admin-btn"
+                        onclick="loadComplaints()">
+
+                    Load All Complaints
+
+                </button>
+
+            </div>
+
+            <div id="allComplaints"></div>
+
+        </div>
+
+    </section>
+
+    <script src="/js/script.js"></script>
+
+</body>
+
+</html>

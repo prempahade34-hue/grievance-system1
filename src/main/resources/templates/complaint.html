@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complaint Page</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            GrievanceAI
+        </div>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/complaint">Complaint</a>
+            <a href="/tracking">Track</a>
+            <a href="/dashboard">Dashboard</a>
+            <a href="/admin">Admin</a>
+        </div>
+
+    </nav>
+
+    <section class="complaint-section">
+
+        <div class="complaint-box">
+
+            <h1>Register Complaint</h1>
+
+           <input type="text"
+       placeholder="Enter Full Name"
+       class="input-field"
+       id="name">
+           <input type="tel"
+       placeholder="Enter 10 Digit Mobile Number"
+       class="input-field"
+       id="mobile"
+       maxlength="10">
+<select class="input-field" id="department">
+
+
+    <option value="">
+        Select Department
+    </option>
+
+    <option value="Water Department">
+        Water Department
+    </option>
+
+    <option value="Electricity Department">
+        Electricity Department
+    </option>
+
+    <option value="Road Department">
+        Road Department
+    </option>
+
+    <option value="Sanitation Department">
+        Sanitation Department
+    </option>
+
+</select>
+
+      <textarea
+    class="input-field textarea-field"
+    placeholder="Describe Your Complaint"
+    onkeyup="detectDepartment()"
+    id="description"></textarea>
+            <button type="button"
+                    class="voice-btn"
+                    onclick="startVoiceRecognition()">
+
+                🎤 Start Voice Complaint
+
+            </button>
+
+        <button type="button"
+        class="submit-btn"
+        onclick="submitComplaint()">
+
+    Submit Complaint
+
+</button>
+
+            <h2 id="tokenText"></h2>
+
+        </div>
+
+    </section>
+
+    <script src="/js/script.js"></script>
+
+</body>
+</html>
